@@ -1,4 +1,4 @@
-# Droply
+# Final thesis App
 
 A simple file storage application built with Next.js, Clerk, Neon, Drizzle, and HeroUI.
 
